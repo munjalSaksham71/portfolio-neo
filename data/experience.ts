@@ -24,10 +24,11 @@ export const experience_data: ExperienceEntry[] = [
       'Architecting data-heavy commerce surfaces, complex cart flows, and a dynamic promo engine for a fast-growing B2B SaaS.',
     highlights: [
       'Lifted application performance ~25% across 15+ high-traffic screens via code-splitting, lazy loading, and memoization.',
-      'Designed an AG Grid–powered datagrid handling 10K+ records with server-side sort, filter, and pagination.',
+      'Designed an AG Grid–powered datagrid handling 70K+ records with server-side sort, filter, and pagination.',
       'Shipped a multi-cart ordering system in React + TS — pricing, promo interactions, partial updates — cutting order time ~40%.',
-      'Built a JSON-rule promo engine with cart-level + product-level discounts and best-price auto-selection.',
-      'Engineered a configurable product customization system with dependency-driven modifier logic, rendered dynamically in the UI.'
+      'Engineered a configurable product customization system supporting 8+ field types — text, number, single/multi-select, media upload (JPEG, video, PDF) — with per-field view variants (swatch, dropdown, chip, radio) and upload constraints (single/multiple, min/max thresholds), enabling merchants to define complex product experiences without code changes.',
+      'Architected a full-scale Discount Engine from scratch — supporting automatic and manual discounts at both product and cart level, customer and product segmentation, and dynamic rule evaluation via JSON Logic — replacing hardcoded promo logic with a flexible, campaign-ready system that non-technical teams can configure independently.',
+      'Integrated multiple payment gateways end-to-end — tokenization, refund flows, and subscription billing — owning the full frontend payment journey from form capture to post-transaction state management.'
     ],
     stack: ['React', 'TypeScript', 'AG Grid', 'Redux', 'Tailwind', 'Node.js']
   },

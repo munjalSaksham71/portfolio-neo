@@ -161,7 +161,7 @@ export const ExperienceTimeline = () => {
                     </p>
 
                     <ul className="mt-10 space-y-4">
-                      {active.highlights.slice(0, 3).map((h, i) => (
+                      {active.highlights.map((h, i) => (
                         <motion.li
                           key={i}
                           initial={{ opacity: 0, x: -12 }}

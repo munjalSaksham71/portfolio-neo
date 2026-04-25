@@ -83,7 +83,6 @@ export default function RootLayout({
           Skip to content
         </a>
         <IntroLoader />
-        <CustomCursor />
         <LenisProvider>
           <StickyNav />
           {children}

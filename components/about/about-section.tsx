@@ -4,7 +4,6 @@ import { useEffect, useRef } from 'react';
 import { motion } from 'motion/react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { PortraitTilt } from './portrait-tilt';
 import { SectionHeading } from '@/components/ui/section-heading';
 
 const bio_text =
@@ -93,12 +92,17 @@ export const AboutSection = () => {
       </div>
 
       <div ref={pin_ref} className="relative">
-        <div className="container_x min-h-[80vh] grid grid-cols-12 gap-6 md:gap-12 items-center py-10">
-          <div className="col-span-12 md:col-span-5">
-            <PortraitTilt />
-          </div>
-          <div className="col-span-12 md:col-span-7">
-            <div className="max-w-2xl">
+        <div className="container_x relative min-h-[80vh] py-10 flex items-center">
+          <div
+            className="pointer-events-none absolute -top-6 right-8 h-40 w-40 rounded-full blur-3xl opacity-70"
+            style={{
+              background:
+                'radial-gradient(60% 60% at 50% 50%, rgba(255,94,26,0.38) 0%, transparent 100%)'
+            }}
+            aria-hidden="true"
+          />
+          <div className="w-full">
+            <div className="max-w-4xl">
               <p className="eyebrow mb-6">[ Bio · scroll to read ]</p>
               <p
                 ref={text_ref}
